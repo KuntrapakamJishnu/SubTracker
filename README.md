@@ -188,7 +188,7 @@ SubTracker/
 
 ##  Author
 
-**Hemanth**  
+**K.Jishnu**  
 Full Stack Developer & Creator of SubTracker  
  
 
