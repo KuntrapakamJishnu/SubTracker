@@ -1,34 +1,77 @@
-#  SubTracker — Smart Subscription Management App
+# 📦 SubTracker — Smart Subscription Management App
 
-SubTracker is a modern full-stack web application designed to help you manage, track, and analyze all your online subscriptions in one place. It provides reminders, insights, and expense management features to make subscription tracking effortless.
+SubTracker is a modern full-stack web application designed to help you efficiently manage all your online subscriptions in one place. Whether it's OTT platforms, productivity tools, cloud services, or memberships — SubTracker keeps track of every renewal date, sends reminders, and provides clear insights into your monthly and yearly spending.
 
-To be noted , I have used basic encryption values might not be so secure , advised to use fully secured one while deploying
-
----
-
-##  Features
-
--  **User Authentication** – Secure login and signup using JWT.
--  **Add / Edit / Delete Subscriptions** – Manage your services easily.
--  **Expense Insights** – Track monthly and yearly spending.
--  **Reminders** – View upcoming renewals and due dates.
--  **Encrypted Credentials** – Optional secure storage for credentials.
--  **Responsive UI** – Modern, clean, and works on all devices.
+> ⚠️ **Security Notice:**  
+> This project currently uses basic encryption for sensitive credential storage. For production-ready environments, please integrate advanced encryption methods (AES-256, bcrypt, Argon2id) or use secure secret managers.
 
 ---
 
-##  Tech Stack
+## 🌟 Features
+
+### 🔐 **Authentication & Security**
+- User signup and login using **JWT**
+- Password hashing
+- Basic encryption for credential fields
+
+### 📋 **Subscription Management**
+- Add new subscription entries  
+- Edit or update subscription details  
+- Delete subscriptions  
+- Categorize subscriptions (OTT, Cloud, Tools, etc.)
+
+### 📊 **Analytics & Insights**
+- Monthly spending summary  
+- Yearly cost overview  
+- Category-wise breakdown  
+- Identifies high-cost subscriptions
+
+### ⏰ **Renewal Reminders**
+- Shows upcoming subscription renewals  
+- Renewal countdown for each service  
+- Helps avoid unexpected charges
+
+### 🖥️ **Responsive UI**
+- Modern and minimal design  
+- Fully responsive on mobile, tablet & desktop  
+- Lightweight CSS-based styling
+
+---
+
+## 🧰 Tech Stack
 
 | Layer | Technology |
-|-------|-------------|
-| Frontend | React.js |
-| Backend | Node.js, Express.js |
-| Database | MongoDB (Mongoose) |
-| Auth | JWT (JSON Web Token) |
-| Styling | CSS |
-| HTTP Client | Axios |
+|-------|------------|
+| **Frontend** | React.js |
+| **Backend** | Node.js, Express.js |
+| **Database** | MongoDB (Mongoose) |
+| **Authentication** | JWT |
+| **Styling** | CSS |
+| **HTTP Client** | Axios |
 
 ---
+
+## 🗂️ Folder Structure
+
+```bash
+SubTracker/
+│
+├── client/                  # React Frontend
+│   ├── public/
+│   └── src/
+│       ├── components/
+│       ├── pages/
+│       ├── services/
+│       └── App.js
+│
+├── server/                  # Backend Server
+│   ├── controllers/
+│   ├── models/
+│   ├── routes/
+│   ├── middleware/
+│   └── server.js
+│
+└── README.md
 
 ##  Project Setup
 
@@ -38,8 +81,9 @@ Follow the steps below to run SubTracker locally.
 
 ```
 
-git clone https://github.com/keepudihemanth/SubTracker.git
+git clone https://github.com/KuntrapakamJishnu/SubTracker.git
 cd SubTracker
+
 
 ```
 
@@ -80,15 +124,7 @@ JWT_SECRET=yourSuperSecretKey
 > REMEMBER: :**Do not commit `.env`** — keep it private.  
 > You can create `.env.example` for contributors:
 
-```
 
-PORT=
-MONGO_URI=
-JWT_SECRET=
-
-```
-
----
 
 ### 4️⃣ Run the App
 
@@ -112,42 +148,7 @@ The frontend will run on `http://localhost:5173`
 
 ---
 
-##  Folder Structure
 
-```bash
-
-SubTracker/
-├── backend/
-│   ├── server.js
-│   ├── routes/
-│   │   ├── auth.js
-│   │   └── subscription.js
-│   ├── models/
-│   │   ├── User.js
-│   │   └── Subscription.js
-│   ├── middleware/
-│   └── .env
-│
-└── frontend/
-├── src/
-│   ├── App.jsx
-│   ├── components/
-│   │   ├── Navbar.jsx
-│   │   ├── Hero.jsx
-│   │   ├── Dashboard.jsx
-│   │   ├── SubscriptionForm.jsx
-│   │   ├── SubscriptionList.jsx
-│   │   ├── Login.jsx
-│   │   ├── Register.jsx
-│   │   └── Footer.jsx
-│   ├── assets/
-│   │   └── hero-image.png
-│   └── index.css
-└── package.json
-
-```
-
----
 
 ##  Security Notes
 
