@@ -1,0 +1,284 @@
+/* 🌐 Reset Defaults */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #6a5acd, #836fff);
+  color: #222;
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* 🧭 Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.navbar h1 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.navbar a {
+  color: #fff;
+  transition: color 0.3s;
+}
+
+.navbar a:hover {
+  color: #ffd700;
+}
+
+.navbar button {
+  padding: 0.5rem 1rem;
+  border: none;
+  background: #ff4757;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.navbar button:hover {
+  background: #e84118;
+}
+
+/* 🔐 Login & Register */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.auth-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  color: #fff;
+  padding: 2rem 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  width: 380px;
+  text-align: center;
+}
+
+.auth-card h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 0.9rem;
+  margin-bottom: 1rem;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.25);
+  color: #fff;
+  font-size: 1rem;
+}
+
+.auth-card input::placeholder {
+  color: #e0e0e0;
+}
+
+.auth-card button {
+  width: 100%;
+  padding: 0.9rem;
+  border: none;
+  border-radius: 50px;
+  background: #fff;
+  color: #6a5acd;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.25s ease;
+}
+
+.auth-card button:hover {
+  transform: translateY(-3px);
+}
+
+.auth-card p {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+.auth-card span {
+  color: #ffd700;
+  cursor: pointer;
+}
+
+/* 📊 Dashboard */
+.dashboard {
+  padding: 3rem 2rem;
+  background: #f9f9ff;
+  min-height: 100vh;
+}
+
+.dashboard-heading {
+  font-size: 2.5rem;
+  font-weight: bold;
+  background: linear-gradient(135deg, #6a5acd, #836fff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+/* 🧩 Stats Cards */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.stat-card {
+  padding: 1.5rem;
+  border-radius: 12px;
+  color: #fff;
+  text-align: center;
+  font-weight: 600;
+  transition: all 0.3s;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.stat-card:hover {
+  transform: translateY(-6px);
+}
+
+.stat-card.purple {
+  background: linear-gradient(135deg, #6a5acd, #836fff);
+}
+.stat-card.orange {
+  background: linear-gradient(135deg, #ff7f50, #ff9966);
+}
+.stat-card.green {
+  background: linear-gradient(135deg, #34a853, #66bb6a);
+}
+
+/* 💳 Subscription Cards */
+.subscriptions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+}
+
+.subscription-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 1.5rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s;
+}
+
+.subscription-card:hover {
+  transform: translateY(-6px);
+}
+
+.subscription-card h3 {
+  color: #6a5acd;
+  font-size: 1.2rem;
+}
+
+.subscription-card p {
+  margin: 0.3rem 0;
+  color: #555;
+}
+
+/* ➕ Add Subscription */
+.add-subscription-container {
+  text-align: right;
+  margin-bottom: 1.5rem;
+}
+
+.add-subscription-btn {
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 50px;
+  font-weight: 600;
+  background: linear-gradient(135deg, #6a5acd, #836fff);
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.add-subscription-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(106, 90, 205, 0.4);
+}
+
+/* 🪟 Modal */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal-content {
+  background: #1e1e2f;
+  color: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  width: 400px;
+  text-align: center;
+  position: relative;
+}
+
+.modal-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .hero-text {
+    max-width: 100%;
+  }
+  .auth-card {
+    width: 90%;
+  }
+  .navbar ul {
+    display: none;
+  }
+}
